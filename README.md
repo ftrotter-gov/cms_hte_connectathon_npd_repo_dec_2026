@@ -22,3 +22,4 @@ All times are Eastern Standard Time (EST).
 - **2:00 p.m.** — Querying the NPD FHIR API (Nat Osit)
 - **2:30 p.m.** — No tutorial scheduled. Split into breakout rooms as needed.
 
+See a list of useful references in [references.md](references.md)
