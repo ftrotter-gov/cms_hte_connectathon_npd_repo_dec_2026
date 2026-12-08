@@ -1,8 +1,14 @@
-references and useful links
+reference
 
-- [CMS National Provider Directory](https://directory.cms.gov/)
-- [HL7 FAST FHIR National Directory of Healthcare Providers and Services (NDH) Implementation Guide](https://hl7.org/fhir/us/ndh/)
-- [NDH Reference Implementation (Swagger UI)](https://ndh-server.fast.hl7.org/fhir/swagger-ui/)
-- [AEGIS Touchstone FHIR Testing](https://touchstone.aegis.net/touchstone/)
-- [CMS Health Technology Ecosystem](https://www.cms.gov/initiatives/health-technology-ecosystem/overview)
-- [CMS Office of Health Technology and Products (OHTP) Announcement in the Federal Register](https://www.federalregister.gov/d/2026-11743)
+- [CMS National Provider Directory](https://directory.cms.gov/) — CMS’s official directory portal lets providers view, manage, and verify their directory information.
+- [HL7 FAST FHIR National Directory of Healthcare Providers and Services (NDH) Implementation Guide](https://hl7.org/fhir/us/ndh/) — This HL7 guide defines the FHIR profiles and API conventions developers can follow to build interoperable healthcare directories.
+- [NDH Reference Implementation (Swagger UI)](https://ndh-server.fast.hl7.org/fhir/swagger-ui/) — This interactive API explorer lets developers try queries against an implementation of the NDH guide and inspect the responses.
+- [AEGIS Touchstone FHIR Testing](https://touchstone.aegis.net/touchstone/) — This automated testing platform lets implementers run FHIR test scripts against their systems to check interoperability.
+- [CMS Health Technology Ecosystem](https://www.cms.gov/initiatives/health-technology-ecosystem/overview) — This CMS initiative overview explains how the NPD fits into the agency’s broader effort to connect healthcare data, systems, and tools.
+- [CMS Office of Health Technology and Products (OHTP) Announcement in the Federal Register](https://www.federalregister.gov/d/2026-11743) — This Federal Register notice establishes OHTP and describes its responsibilities, including its role in modernizing the NPD.
+- [Reference data for NPD](https://github.com/ftrotter-gov/FederatedPayerIdentifier/tree/main/reference_data) — This collection documents payer identifier systems and provides reference data for interpreting payer identifiers used in NPD work.
+- [Well-known file format for payer metadata](https://github.com/ftrotter-gov/FederatedPayerIdentifier/blob/main/WellKnownFileFormat.md) — This document defines how payers can publish a machine-readable index at a predictable URL so clients can discover payer metadata and endpoints.
+- [Federated Payer Identifier (FPI) Specification](https://github.com/ftrotter-gov/FederatedPayerIdentifier/blob/main/FederatedPayerIdentifierSpecification.md) — This specification defines how to identify payers consistently across systems so directory records and endpoints can be associated with the right payer.
+- [CMS Payer Endpoint Seed (well-known files derived from Medicare Advantage payer reporting)](https://github.com/ftrotter-gov/CMSPayerEndpointSeed) — This repository provides well-known files derived from Medicare Advantage payer reporting that can seed payer endpoint discovery.
+- [NPD Data Expectation Suite](https://github.com/ftrotter-gov/npd_data_expectations) — This suite defines data quality expectations that can be used to check NPD data for inconsistencies.
+- [Neo4j Analysis Tool for NPD](https://github.com/ftrotter-gov/fhir_directory_neo4j) — This Neo4j tool helps users explore relationships in NPD FHIR data through graph queries.
