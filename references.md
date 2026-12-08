@@ -12,3 +12,4 @@ reference
 - [CMS Payer Endpoint Seed (well-known files derived from Medicare Advantage payer reporting)](https://github.com/ftrotter-gov/CMSPayerEndpointSeed) — This repository provides well-known files derived from Medicare Advantage payer reporting that can seed payer endpoint discovery.
 - [NPD Data Expectation Suite](https://github.com/ftrotter-gov/npd_data_expectations) — This suite defines data quality expectations that can be used to check NPD data for inconsistencies.
 - [Neo4j Analysis Tool for NPD](https://github.com/ftrotter-gov/fhir_directory_neo4j) — This Neo4j tool helps users explore relationships in NPD FHIR data through graph queries.
+- [Endpoint type file](https://github.com/ftrotter-gov/FederatedPayerIdentifier/blob/main/reference_data/endpoint_types.json) - list of endpoint types
