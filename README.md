@@ -17,9 +17,9 @@ All times are Eastern Standard Time (EST).
 - **11:30 a.m.** — NPD overview and review of [directory.cms.gov](https://directory.cms.gov) (Fred)
 - **12:00 p.m.** — [NDH Reference Implementation](https://ndh-server.fast.hl7.org/fhir/swagger-ui/) tutorial (Patrick)
 - **12:30 p.m.** — [AEGIS Touchstone](https://touchstone.aegis.net/) testing tutorial
-- **1:00 p.m.** — Feedback UX process (Bridgette, coordination needed on Tuesday)
+- **1:00 p.m.** — Feedback UX process (Brigitte, coordination needed on Tuesday)
 - **1:30 p.m.** — Endpoint Feedback API (Nash)
-- **2:00 p.m.** — Querying the NPD FHIR API (Nat Osit)
+- **2:00 p.m.** — Querying the NPD FHIR API (Nat)
 - **2:30 p.m.** — No tutorial scheduled. Split into breakout rooms as needed.
 
 See a list of useful references in [references.md](references.md)
